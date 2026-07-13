@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قوة | QUWWA — اختر هدفك</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <span class="dot"></span>
+    <div>
+      <span data-i18n="brand">قوّة</span>
+      <small data-i18n="brandSub">مدرّبك الرياضي</small>
+    </div>
+  </div>
+  <div class="top-controls">
+    <button class="pill-btn" id="navNutrition">🍎 <span data-i18n="navNutrition">التغذية</span></button>
+    <button class="pill-btn" id="langToggle" aria-label="Switch language">🌐 <span id="langLabel">EN</span></button>
+    <button class="pill-btn" id="themeToggle" aria-label="Toggle dark mode">🌙 <span id="themeLabel" data-i18n="dark">داكن</span></button>
+  </div>
+</div>
+
+<section class="page">
+  <div class="crumbs">
+    <a class="back" href="index.html" data-i18n="backHome">→ رجوع</a>
+    <span class="seg"><span class="tag" id="crumbLocation"></span></span>
+  </div>
+  <h2 style="font-size:clamp(24px,4vw,36px);margin-bottom:6px;" data-i18n="goalTitle">شو هدفك اليوم؟</h2>
+  <p style="color:var(--text-dim);margin:0 0 8px;" data-i18n="goalSub">اختر الهدف لنعرض لك التمارين المناسبة لمكانك.</p>
+  <div class="grid" id="goalGrid"></div>
+</section>
+
+<footer data-i18n="footer">قوّة — تمرّن بذكاء، في بيتك أو في الجيم أو على الملعب. 💪</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/page-goal.js"></script>
+</body>
+</html>

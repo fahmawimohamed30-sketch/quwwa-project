@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قوة | QUWWA — حاسبة التغذية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <span class="dot"></span>
+    <div>
+      <span data-i18n="brand">قوّة</span>
+      <small data-i18n="brandSub">مدرّبك الرياضي</small>
+    </div>
+  </div>
+  <div class="top-controls">
+    <button class="pill-btn" id="navNutrition">🍎 <span data-i18n="navNutrition">التغذية</span></button>
+    <button class="pill-btn" id="langToggle" aria-label="Switch language">🌐 <span id="langLabel">EN</span></button>
+    <button class="pill-btn" id="themeToggle" aria-label="Toggle dark mode">🌙 <span id="themeLabel" data-i18n="dark">داكن</span></button>
+  </div>
+</div>
+
+<section class="page">
+  <div class="crumbs">
+    <a class="back" href="index.html" data-i18n="backHome">→ رجوع</a>
+  </div>
+  <div class="hero" style="padding-top:6px;">
+    <h1 style="font-size:clamp(26px,5vw,42px);" data-i18n="nutTitle">احسب احتياجك الغذائي</h1>
+    <p data-i18n="nutSub">أدخل بياناتك لنحسب لك السعرات والبروتين والكارب والدهون المناسبة لهدفك.</p>
+  </div>
+  <div class="nut-wrap" style="margin-top:20px;">
+    <div class="nut-card">
+      <div class="field">
+        <label data-i18n="nutGender">الجنس</label>
+        <div class="seg-group" id="genderGroup">
+          <button type="button" class="seg-btn active" data-val="male" data-i18n="male">ذكر</button>
+          <button type="button" class="seg-btn" data-val="female" data-i18n="female">أنثى</button>
+        </div>
+      </div>
+      <div class="field">
+        <label data-i18n="nutAge">العمر (سنة)</label>
+        <input type="number" id="nutAge" min="10" max="90" value="25">
+      </div>
+      <div class="field">
+        <label data-i18n="nutWeight">الوزن (كغم)</label>
+        <input type="number" id="nutWeight" min="30" max="220" value="70">
+      </div>
+      <div class="field">
+        <label data-i18n="nutHeight">الطول (سم)</label>
+        <input type="number" id="nutHeight" min="120" max="230" value="175">
+      </div>
+      <div class="field">
+        <label data-i18n="nutActivity">مستوى النشاط</label>
+        <select id="nutActivity">
+          <option value="1.2" data-i18n="act1">قليل الحركة (عمل مكتبي)</option>
+          <option value="1.375" data-i18n="act2">نشاط خفيف (1-3 أيام تمرين)</option>
+          <option value="1.55" selected data-i18n="act3">نشاط متوسط (3-5 أيام تمرين)</option>
+          <option value="1.725" data-i18n="act4">نشاط عالٍ (6-7 أيام تمرين)</option>
+          <option value="1.9" data-i18n="act5">نشاط مكثف جداً (رياضي/عمل بدني)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label data-i18n="nutGoal">الهدف</label>
+        <div class="seg-group" id="nutGoalGroup">
+          <button type="button" class="seg-btn active" data-val="loss" data-i18n="loss">تخفيف وزن</button>
+          <button type="button" class="seg-btn" data-val="maintain" data-i18n="maintain">ثبات الوزن</button>
+          <button type="button" class="seg-btn" data-val="muscle" data-i18n="muscle">بناء عضلات</button>
+        </div>
+      </div>
+      <button class="calc-btn" id="calcNutBtn" data-i18n="calcBtn">احسب الآن</button>
+    </div>
+
+    <div class="nut-results" id="nutResults">
+      <div class="nut-placeholder" id="nutPlaceholder">
+        <div style="font-size:34px;">🍽️</div>
+        <div data-i18n="nutPlaceholder">النتائج بتظهر هون بعد ما تضغط "احسب الآن".</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer data-i18n="footer">قوّة — تمرّن بذكاء، في بيتك أو في الجيم أو على الملعب. 💪</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/page-nutrition.js"></script>
+</body>
+</html>
